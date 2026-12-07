@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"exp3_exti\startup_stm32f103xb.o"
+"exp3_exti\main.o"
+"exp3_exti\gpio.o"
+"exp3_exti\stm32f1xx_it.o"
+"exp3_exti\stm32f1xx_hal_msp.o"
+"exp3_exti\stm32f1xx_hal_gpio_ex.o"
+"exp3_exti\stm32f1xx_hal.o"
+"exp3_exti\stm32f1xx_hal_rcc.o"
+"exp3_exti\stm32f1xx_hal_rcc_ex.o"
+"exp3_exti\stm32f1xx_hal_gpio.o"
+"exp3_exti\stm32f1xx_hal_dma.o"
+"exp3_exti\stm32f1xx_hal_cortex.o"
+"exp3_exti\stm32f1xx_hal_pwr.o"
+"exp3_exti\stm32f1xx_hal_flash.o"
+"exp3_exti\stm32f1xx_hal_flash_ex.o"
+"exp3_exti\stm32f1xx_hal_exti.o"
+"exp3_exti\system_stm32f1xx.o"
+--strict --scatter "exp3_exti\exp3_exti.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "exp3_exti.map" -o exp3_exti\exp3_exti.axf
