@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"exp6_pwm\startup_stm32f103xb.o"
+"exp6_pwm\main.o"
+"exp6_pwm\gpio.o"
+"exp6_pwm\tim.o"
+"exp6_pwm\stm32f1xx_it.o"
+"exp6_pwm\stm32f1xx_hal_msp.o"
+"exp6_pwm\stm32f1xx_hal_gpio_ex.o"
+"exp6_pwm\stm32f1xx_hal_tim.o"
+"exp6_pwm\stm32f1xx_hal_tim_ex.o"
+"exp6_pwm\stm32f1xx_hal.o"
+"exp6_pwm\stm32f1xx_hal_rcc.o"
+"exp6_pwm\stm32f1xx_hal_rcc_ex.o"
+"exp6_pwm\stm32f1xx_hal_gpio.o"
+"exp6_pwm\stm32f1xx_hal_dma.o"
+"exp6_pwm\stm32f1xx_hal_cortex.o"
+"exp6_pwm\stm32f1xx_hal_pwr.o"
+"exp6_pwm\stm32f1xx_hal_flash.o"
+"exp6_pwm\stm32f1xx_hal_flash_ex.o"
+"exp6_pwm\stm32f1xx_hal_exti.o"
+"exp6_pwm\system_stm32f1xx.o"
+--strict --scatter "exp6_pwm\exp6_pwm.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "exp6_pwm.map" -o exp6_pwm\exp6_pwm.axf
