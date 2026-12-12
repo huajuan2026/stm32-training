@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"exp5_uart\startup_stm32f103xb.o"
+"exp5_uart\main.o"
+"exp5_uart\gpio.o"
+"exp5_uart\dma.o"
+"exp5_uart\usart.o"
+"exp5_uart\stm32f1xx_it.o"
+"exp5_uart\stm32f1xx_hal_msp.o"
+"exp5_uart\stm32f1xx_hal_gpio_ex.o"
+"exp5_uart\stm32f1xx_hal_uart.o"
+"exp5_uart\stm32f1xx_hal.o"
+"exp5_uart\stm32f1xx_hal_rcc.o"
+"exp5_uart\stm32f1xx_hal_rcc_ex.o"
+"exp5_uart\stm32f1xx_hal_gpio.o"
+"exp5_uart\stm32f1xx_hal_dma.o"
+"exp5_uart\stm32f1xx_hal_cortex.o"
+"exp5_uart\stm32f1xx_hal_pwr.o"
+"exp5_uart\stm32f1xx_hal_flash.o"
+"exp5_uart\stm32f1xx_hal_flash_ex.o"
+"exp5_uart\stm32f1xx_hal_exti.o"
+"exp5_uart\system_stm32f1xx.o"
+--strict --scatter "exp5_uart\exp5_uart.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "exp5_uart.map" -o exp5_uart\exp5_uart.axf

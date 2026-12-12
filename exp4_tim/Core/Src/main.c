@@ -59,7 +59,7 @@ void SystemClock_Config(void);
 /* USER CODE END 0 */
 
 /**
-  * @brief  The application entry point.
+  * @ brief  The application entry point.
   * @retval int
   */
 int main(void)
@@ -92,7 +92,7 @@ int main(void)
   
 	HAL_TIM_Base_Start_IT(&htim2);
 
-  /* USER CODE END 2 */
+  /* USE R CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
